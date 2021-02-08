@@ -9,7 +9,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ## PICO playing interactive music using Vibration Switch / Sensor ( Scope of improvement ) -
 
-[Circuit Diagram](https://github.com/atyadav/pico-micropython-examples/blob/master/pwm/BuzzerMusic.png?raw=true)
+![](https://github.com/atyadav/pico-micropython-examples/blob/master/pwm/BuzzerMusic.png?raw=true)
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=syOiT0tmMos
 " target="_blank"><img src="http://img.youtube.com/vi/syOiT0tmMos/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
