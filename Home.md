@@ -11,6 +11,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ![](https://github.com/atyadav/pico-micropython-examples/blob/master/pwm/BuzzerMusic.png?raw=true)
 
+Video showing how it works -
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=syOiT0tmMos
 " target="_blank"><img src="http://img.youtube.com/vi/syOiT0tmMos/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
